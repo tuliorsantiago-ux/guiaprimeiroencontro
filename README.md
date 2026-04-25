@@ -1,2 +1,3 @@
-# guiaprimeiroencontro40
-Pagina de Vendas para o primeiro encontro 40+
+# Welcome to your Lovable project
+
+TODO: Document your project here
