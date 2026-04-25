@@ -6,5 +6,8 @@ import "@fontsource/fira-sans/400.css";
 import "@fontsource/fira-sans/500.css";
 import "@fontsource/fira-sans/600.css";
 import "./index.css";
+import { inject } from '@vercel/analytics';
+
+inject();
 
 createRoot(document.getElementById("root")!).render(<App />);
